@@ -670,6 +670,56 @@
                 font-weight: 600;
                 text-decoration: none;
             }
+            /* Pagamento por Pix */
+
+            .pix-panel {
+                margin-top: 30px;
+                padding: 22px;
+                border: 1px solid var(--line);
+                border-radius: var(--radius);
+                background: var(--surface);
+                display: grid;
+                gap: 12px;
+            }
+
+            .pix-controls {
+                display: flex;
+                flex-wrap: wrap;
+                align-items: center;
+                gap: 12px;
+            }
+
+            .pix-key {
+                flex: 1 1 170px;
+                min-width: 0;
+                width: 100%;
+                min-height: 55px;
+                padding: 10px 14px;
+                border: 1px solid var(--line);
+                border-radius: 13px;
+                background: var(--bg);
+                color: var(--champ);
+                font: 700 1.1rem/1.4 var(--font);
+                letter-spacing: .025em;
+            }
+
+            .pix-key:focus-visible {
+                outline: 3px solid var(--champ);
+                outline-offset: 3px;
+            }
+
+            .pix-hint {
+                font-size: .9rem;
+            }
+
+            .pix-status {
+                font-size: .9rem;
+                color: var(--champ);
+            }
+
+            .pix-status:empty {
+                display: none;
+            }
 
             .footer {
                 padding: 30px 0 100px;
@@ -1028,6 +1078,14 @@
 
                 .driver {
                     padding: 22px;
+                }
+
+                .pix-panel {
+                    padding: 16px;
+                }
+
+                .pix-controls .btn {
+                    width: 100%;
                 }
 
                 .driver-photo {
@@ -1447,6 +1505,29 @@
                         </button>
                     </div>
                 </div>
+
+                <!-- Pagamento por Pix -->
+                <div class="wrap pix-panel" id="pagamento" aria-labelledby="pixTitle">
+                    <h3 id="pixTitle" data-i18n="pixTitle">Pagamento via Pix</h3>
+                    <label for="pixKey" data-i18n="pixLabel">Chave Pix</label>
+                    <div class="pix-controls">
+                        <input
+                            class="pix-key"
+                            id="pixKey"
+                            type="text"
+                            value="85920089357"
+                            readonly
+                        >
+                        <button class="btn" type="button" id="copyPix">
+                            <svg class="icon" aria-hidden="true">
+                                <use href="#i-copy" />
+                            </svg>
+                            <span data-i18n="pixCopy">Copiar chave Pix</span>
+                        </button>
+                    </div>
+                    <p class="pix-hint" data-i18n="pixHint">Pague o valor combinado. Confira o destinatário no banco antes de confirmar.</p>
+                    <p class="pix-status" id="pixStatus" role="status" aria-live="polite"></p>
+                </div>
             </section>
         </main>
 
@@ -1589,6 +1670,12 @@
                     "q6": "Preciso pagar mensalidade para usar?",
                     "a6": "Não. Cada viagem é combinada diretamente com David.",
                     "ctaH": "Vamos agendar sua viagem?",
+                    "pixTitle": "Pagamento via Pix",
+                    "pixLabel": "Chave Pix",
+                    "pixCopy": "Copiar chave Pix",
+                    "pixHint": "Pague o valor combinado. Confira o destinatário no banco antes de confirmar.",
+                    "pixCopied": "Chave Pix copiada!",
+                    "pixCopyFail": "Selecione e copie a chave Pix.",
                     "quote": "Solicitar orçamento",
                     "city": "Fortaleza, Ceará, Brasil",
                     "footerTag": "Uma iniciativa UrbanWatch.app.",
@@ -1672,6 +1759,12 @@
                     "q6": "Is there a monthly subscription?",
                     "a6": "No. Each ride is arranged directly with David.",
                     "ctaH": "Ready to book your ride?",
+                    "pixTitle": "Pay with Pix",
+                    "pixLabel": "Pix key",
+                    "pixCopy": "Copy Pix key",
+                    "pixHint": "Pay the agreed amount. Check the recipient in your banking app before confirming.",
+                    "pixCopied": "Pix key copied!",
+                    "pixCopyFail": "Select and copy the Pix key.",
                     "quote": "Request a quote",
                     "city": "Fortaleza, Ceará, Brazil",
                     "footerTag": "An UrbanWatch.app initiative.",
@@ -1755,6 +1848,12 @@
                     "q6": "需要支付月费吗？",
                     "a6": "无需月费，每次行程直接与 David 商定。",
                     "ctaH": "准备预约出行吗？",
+                    "pixTitle": "Pix 付款",
+                    "pixLabel": "Pix 收款密钥",
+                    "pixCopy": "复制 Pix 密钥",
+                    "pixHint": "请支付约定金额，并在银行应用中确认收款人。",
+                    "pixCopied": "Pix 密钥已复制！",
+                    "pixCopyFail": "请选择并复制 Pix 密钥。",
                     "quote": "咨询报价",
                     "city": "巴西塞阿拉州福塔莱萨",
                     "footerTag": "UrbanWatch.app 推出的服务。",
@@ -1778,6 +1877,8 @@
             const lang = document.getElementById("lang");
             const dialog = document.getElementById("shareDialog");
             const status = document.getElementById("shareStatus");
+            const pixKey = document.getElementById("pixKey");
+            const pixStatus = document.getElementById("pixStatus");
             const nativeShare = document.getElementById("nativeShare");
             const closeShare = document.getElementById("closeShare");
             const shareWhatsApp = document.getElementById("shareWhatsApp");
@@ -1820,6 +1921,7 @@
                 document.querySelector(".qr").alt = t.qr;
                 shareWhatsApp.href = "https://wa.me/?text=" + encodeURIComponent(t.shareMsg + "\n" + PORTAL_URL);
                 status.textContent = "";
+                pixStatus.textContent = "";
 
                 try {
                     localStorage.setItem(STORAGE_KEY, current);
@@ -1920,6 +2022,30 @@
                     selection.removeAllRanges();
                     selection.addRange(range);
                     status.textContent = translations[current].copyFail;
+                }
+            });
+
+            // 08. Copiar chave Pix
+            document.getElementById("copyPix").addEventListener("click", async () => {
+                try {
+                    if (!navigator.clipboard || !window.isSecureContext) {
+                        throw new Error("clipboard");
+                    }
+                    await navigator.clipboard.writeText(pixKey.value);
+                    pixStatus.textContent = translations[current].pixCopied;
+                } catch (error) {
+                    pixKey.focus();
+                    pixKey.select();
+                    pixKey.setSelectionRange(0, pixKey.value.length);
+                    let copied = false;
+                    try {
+                        copied = document.execCommand("copy");
+                    } catch (copyError) {
+                        // A chave permanece selecionada para cópia manual.
+                    }
+                    pixStatus.textContent = copied
+                        ? translations[current].pixCopied
+                        : translations[current].pixCopyFail;
                 }
             });
         </script>
