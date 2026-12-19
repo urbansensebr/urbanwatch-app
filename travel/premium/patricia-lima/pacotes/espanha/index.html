@@ -1,18 +1,25 @@
 <!DOCTYPE html>
-<html data-language="pt" lang="pt-BR">
- <head>
-  <!-- PORTAL PREMIUM URBANWATCH.APP — PATRÍCIA LIMA | ESPANHA 2027
-     TROCAS RÁPIDAS: espanha.webp e Programa_Espanha_2027.pdf na mesma pasta.
-     CSS e JavaScript incorporados neste index.html. -->
-  <meta charset="utf-8"/>
-  <meta content="width=device-width,initial-scale=1" name="viewport"/>
-  <meta content="#070707" name="theme-color"/>
-  <title>
-   Espanha Entre Amigos 2027 | Patrícia Lima
-  </title>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;700&amp;family=Montserrat:wght@400;600;800&amp;display=swap" rel="stylesheet"/>
+<html lang="pt-BR" data-language="pt">
+<head>
+  <!-- URBANWATCH.APP / PORTAL PREMIUM PATRÍCIA LIMA / ESPANHA ENTRE AMIGOS 2027
+       Todos os arquivos de imagem e o PDF ficam na mesma pasta deste index.
+       CSS e JavaScript incorporados. -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#070707">
+  <meta name="description" content="Espanha Entre Amigos 2027: 6 a 21 de setembro, com Patrícia Lima e Lefer Viagens.">
+  <title>Espanha Entre Amigos 2027 | Patrícia Lima - Lefer Viagens</title>
+  <link rel="canonical" href="https://urbanwatch.app/travel/premium/patricia-lima/pacotes/espanha/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Espanha Entre Amigos 2027 | Patrícia Lima">
+  <meta property="og:description" content="6 a 21 de setembro de 2027 · 16 dias · 15 noites">
+  <meta property="og:url" content="https://urbanwatch.app/travel/premium/patricia-lima/pacotes/espanha/">
+  <meta property="og:image" content="https://urbanwatch.app/travel/premium/patricia-lima/pacotes/espanha/espanha.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&amp;family=Montserrat:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet">
   <style>
-   /* 01 — ESTILOS E RESPONSIVIDADE */
+/* 01 — ESTILOS E RESPONSIVIDADE */
 
 :root {
   --black: #070707;
@@ -589,461 +596,1232 @@ header {
   font: inherit;
   letter-spacing: inherit;
 }
-header {
-  position: sticky;
-  top: 0;
-}
-.head {
-  flex-wrap: wrap;
-}
-.nav {
-  display: flex;
-  justify-content: center;
-  gap: 24px;
-  padding: 10px;
-  font-size: .8rem;
-}
-.lang button {
-  background: none;
-  color: white;
-  border: 0;
-  padding: 9px;
-  cursor: pointer;
-}
-.lang button.active {
-  background: #d4af37;
-  color: black;
-  border-radius: 30px;
-}
-.sphero {
-  padding: 40px 0;
-  background: linear-gradient(90deg,#070707 30%,#070707aa),url('espanha.webp') center/cover;
-}
-.spgrid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit,minmax(245px,1fr));
-  gap: 16px;
-  margin-top: 28px;
-}
-.tile {
-  background: #171717;
-  border: 1px solid #ffffff18;
-  border-radius: 24px;
-  padding: 24px;
-}
-.tile h3 {
-  color: #f1e5ac;
-  font-size: 1.7rem;
-}
-.actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px;
-  margin: 25px 0;
-}
-.sphero h1 {
-  font-size: clamp(4rem,12vw,8rem);
-  line-height: 1;
-}
-.sphero h2 {
-  color: #d4af37;
-  font-size: 2.5rem;
-}
-.floating {
-  position: fixed;
-  bottom: 20px;
-  right: 20px;
-  z-index: 1000;
-  background: #18bd62;
-  color: white;
-  border-radius: 50%;
-  padding: 18px;
-  font-weight: 800;
-}
-.sharebox {
-  position: fixed;
-  inset: 0;
-  background: #000b;
-  display: grid;
-  place-items: center;
-  z-index: 2000;
-}
-.sharebox[hidden] {
-  display: none;
+/* 02 — AJUSTES DO ROTEIRO ESPANHA */
+body {
+  min-width: 320px;
 }
 button {
+  font: inherit;
   cursor: pointer;
 }
-footer {
-  padding: 40px;
-  text-align: center;
-  color: #aaa;
+a:focus-visible, button:focus-visible {
+  outline: 2px solid var(--gold2);
+  outline-offset: 4px;
 }
+.hero {
+  min-height: 880px;
+  padding-top: 170px;
+  padding-bottom: 60px;
+}
+.hero-bg img {
+  object-position: 50% 42%;
+}
+.hero-bg:after {
+  background: linear-gradient(180deg,rgba(0,0,0,.2),rgba(0,0,0,.15) 25%,rgba(0,0,0,.93) 85%),
+              linear-gradient(90deg,rgba(0,0,0,.45),transparent);
+}
+.hero h1 {
+  line-height: .95;
+}
+.hero h1 span {
+  margin-top: 12px;
+}
+.hero-content {
+  width: min(100% - 32px,var(--max));
+  max-width: var(--max);
+}
+.hero-content > * {
+  max-width: 850px;
+}
+.hero-title {
+  text-shadow: 0 2px 22px #0008;
+}
+.fact strong {
+  line-height: 1.2;
+}
+.visual figure,
+.gallery figure {
+  position: relative;
+  overflow: hidden;
+  border-radius: 22px;
+  background: var(--graphite);
+}
+.visual {
+  align-items: stretch;
+}
+.visual > figure img {
+  height: 100%;
+  min-height: 400px;
+  object-position: 45% center;
+}
+.stack img {
+  height: 250px;
+}
+.visual figcaption,
+.gallery figcaption {
+  position: absolute;
+  inset: auto 0 0;
+  padding: 24px 18px 12px;
+  font-size: .86rem;
+  font-weight: 700;
+  background: linear-gradient(transparent,rgba(0,0,0,.9));
+}
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(6,minmax(0,1fr));
+  grid-auto-rows: auto;
+  gap: 16px;
+}
+.gallery figure:nth-child(n) {
+  grid-column: span 2;
+  grid-row: auto;
+  aspect-ratio: 1.35;
+}
+.gallery figure:nth-child(1),
+.gallery figure:nth-child(2) {
+  grid-column: span 3;
+  aspect-ratio: 1.6;
+}
+.gallery figure:nth-child(5) {
+  grid-column: span 2;
+}
+.gallery figure:last-child {
+  grid-column: span 6;
+  aspect-ratio: 2.35;
+}
+.nights {
+  display: grid;
+  grid-template-columns: repeat(5,minmax(0,1fr));
+  gap: 12px;
+  margin-top: 32px;
+}
+.nights .city {
+  padding: 20px 16px;
+}
+.nights .city h3 {
+  font-size: 1.6rem;
+}
+.nights .city p {
+  margin-top: 8px;
+}
+.days {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: 16px;
+  margin-top: 32px;
+}
+.day {
+  display: grid;
+  grid-template-columns: 72px minmax(0,1fr);
+  gap: 15px;
+  align-items: start;
+  padding: 24px;
+  border: 1px solid rgba(255,255,255,.09);
+  border-radius: 22px;
+  background: var(--graphite);
+}
+.day-date {
+  padding: 12px 5px;
+  color: var(--gold2);
+  text-align: center;
+  border: 1px solid rgba(212,175,55,.3);
+  border-radius: 14px;
+  font-weight: 800;
+  font-size: .98rem;
+}
+.day h3 {
+  font-size: 1.7rem;
+  line-height: 1.1;
+  color: var(--gold2);
+}
+.day p {
+  color: var(--muted);
+  margin-top: 9px;
+  font-size: .88rem;
+}
+.day .overnight {
+  margin-top: 12px;
+  font-size: .75rem;
+  color: var(--gold2);
+}
+.panel h3,
+.pdfbox h3 {
+  color: var(--gold2);
+  font-size: 1.9rem;
+}
+.final .eyebrow {
+  justify-content: center;
+}
+.final .actions {
+  justify-content: center;
+}
+.footer {
+  padding-bottom: 88px;
+}
+.dialog {
+  max-height: calc(100dvh - 24px);
+  overflow: auto;
+}
+.dialog h2 {
+  padding: 0 20px;
+  font-size: 2rem;
+}
+.dialog .sharebox {
+  align-items: center;
+}
+.dialog .link {
+  min-width: 0;
+}
+.whatsapp {
+  box-shadow: 0 5px 24px #0008;
+}
+@media(max-width:850px) {
+  .hero {
+    min-height: 0;
+  }
+  .nights {
+    grid-template-columns: repeat(2,minmax(0,1fr));
+  }
+  .nights .city:last-child {
+    grid-column: 1 / -1;
+  }
+  .visual > figure img {
+    min-height: 0;
+    height: auto;
+    aspect-ratio: 1.44;
+  }
+  .stack img {
+    height: auto;
+    aspect-ratio: 1.5;
+  }
+  .gallery figure:nth-child(n) {
+    grid-column: span 3;
+    grid-row: auto;
+    aspect-ratio: 1.35;
+  }
+}
+@media(max-width:560px) {
+  .section {
+    padding: 58px 0;
+  }
+  .head {
+    min-height: 68px;
+    gap: 6px;
+  }
+  .brand {
+    gap: 6px;
+  }
+  .brand strong {
+    font-size: .72rem;
+  }
+  .mark {
+    width: 34px;
+    height: 34px;
+  }
+  .controls {
+    gap: 5px;
+  }
+  .langs {
+    padding: 3px;
+    gap: 0;
+  }
+  .lang {
+    padding: 6px 7px;
+    font-size: .66rem;
+  }
+  .share {
+    width: 36px;
+    height: 36px;
+  }
+  .hero {
+    padding: 140px 0 35px;
+    min-height: 100svh;
+  }
+  .hero h1 {
+    font-size: clamp(3.45rem,15vw,5.5rem);
+  }
+  .hero-content {
+    width: min(100% - 24px,var(--max));
+  }
+  .hero-bg img {
+    object-position: 52% center;
+  }
+  .facts {
+    gap: 8px;
+    margin-top: 24px;
+  }
+  .fact {
+    padding: 12px 16px;
+  }
+  .hero .actions .btn {
+    width: 100%;
+  }
+  .stack {
+    grid-template-columns: 1fr;
+  }
+  .gallery {
+    grid-template-columns: 1fr;
+    gap: 14px;
+    grid-auto-rows: auto;
+  }
+  .gallery figure:nth-child(n) {
+    grid-column: 1;
+    grid-row: auto;
+    aspect-ratio: 1.45;
+  }
+  .days {
+    grid-template-columns: 1fr;
+  }
+  .day {
+    padding: 18px 14px;
+    grid-template-columns: 57px minmax(0,1fr);
+    gap: 10px;
+  }
+  .day h3 {
+    font-size: 1.55rem;
+  }
+  .price-card,.panel,.pdfbox {
+    padding: 22px;
+  }
+  .final {
+    padding: 64px 0;
+  }
+}
+@media(max-width:350px) {
+  .brand strong {
+    max-width: 53px;
+    white-space: normal;
+    line-height: 1.15;
+  }
+}
+
   </style>
- </head>
- <body>
-  <!-- Cabeçalho e navegação -->
+</head>
+<body>
+  <!-- 03 — CABEÇALHO FIXO / IDIOMAS / COMPARTILHAMENTO -->
   <header>
-   <div class="container head">
-    <a class="brand" href="../../">
-     <span class="mark">
-      PL
-     </span>
-     Patrícia Lima
-    </a>
-    <div class="lang" id="lang">
+    <div class="container head">
+      <a class="brand" href="../../">
+        <span class="mark">PL</span>
+        <strong>Patrícia Lima</strong>
+      </a>
+      <div class="controls">
+        <div class="langs">
+          <button type="button" class="lang active" data-lang="pt" aria-pressed="true">PT</button>
+          <button type="button" class="lang" data-lang="en" aria-pressed="false">EN</button>
+          <button type="button" class="lang" data-lang="es" aria-pressed="false">ES</button>
+          <button type="button" class="lang" data-lang="zh" aria-pressed="false">中文</button>
+        </div>
+        <button type="button" class="share" id="shareOpen" data-aria="share" aria-label="Compartilhar este Portal">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="2.5"></circle><circle cx="6" cy="12" r="2.5"></circle><circle cx="18" cy="19" r="2.5"></circle><path d="m8.2 10.8 7.5-4.4M8.2 13.2l7.5 4.4"></path></svg>
+        </button>
+      </div>
     </div>
-    <button aria-label="Compartilhar" class="btn outline" onclick="share()">
-     ↗
-    </button>
-   </div>
-   <div class="nav">
-    <a data-k="7" href="../../#experiencias">
-    </a>
-    <a data-k="6" href="../../">
-    </a>
-   </div>
+    <div class="subnav">
+      <div class="container">
+        <a data-i18n="other" href="../../#experiencias">Ver outros destinos</a>
+        <a data-i18n="back" href="../../">Voltar ao Portal</a>
+      </div>
+    </div>
   </header>
-  <!-- Conteúdo do pacote -->
+
   <main>
-   <!-- Apresentação e condições comerciais -->
-   <section class="sphero">
-    <div class="container">
-     <h1 data-k="0">
-     </h1>
-     <h2 data-k="1">
-     </h2>
-     <p data-k="2">
-     </p>
-     <p data-k="3">
-     </p>
-     <div class="actions">
-      <a class="btn primary wa" data-k="4">
-      </a>
-      <a class="btn outline" data-k="5" download="" href="Programa_Espanha_2027.pdf">
-      </a>
-     </div>
-     <div class="spgrid">
-      <div class="tile">
-       <h3 data-k="8">
-       </h3>
-       <p>
-        Madrid · Toledo · Granada · Nerja · Frigiliana · Málaga · Sevilha · Barcelona
-       </p>
+    <!-- 04 — ABERTURA DO PACOTE -->
+    <section class="hero">
+      <div class="hero-bg">
+        <img src="espanha-toledo.webp" alt="Toledo" fetchpriority="high">
       </div>
-      <div class="tile">
-       <h3>
-        € 4.400,00
-       </h3>
-       <p data-k="9">
-       </p>
-       <p data-k="10">
-       </p>
-       <p data-k="11">
-       </p>
-       <p data-k="12">
-       </p>
+      <div class="container hero-content">
+        <div class="eyebrow" data-i18n="kicker">Lefer Viagens • 2027</div>
+        <h1 class="hero-title">
+          <span class="hero-country" data-i18n="country">Espanha</span>
+          <span data-i18n="subtitle">Entre Amigos</span>
+        </h1>
+        <div class="date" data-i18n="date">06 a 21 de setembro de 2027</div>
+        <p class="hero-text" data-i18n="hero_intro">Uma viagem em grupo entre cidades históricas, palácios e paisagens da Andaluzia e do Mediterrâneo.</p>
+        <div class="actions">
+          <a class="btn primary" data-i18n="want" href="https://wa.me/5585988830747?text=Ol%C3%A1%2C%20Patr%C3%ADcia%21%20Encontrei%20no%20seu%20Portal%20Premium%20UrbanWatch%20o%20pacote%20Espanha%20Entre%20Amigos%202027%20%2806%2F09%20a%2021%2F09%29%20e%20gostaria%20de%20receber%20mais%20informa%C3%A7%C3%B5es%20sobre%20a%20viagem." target="_blank" rel="noopener">Quero este pacote</a>
+          <a class="btn outline" data-i18n="pdf" href="Programa_Espanha_2027.pdf" download>Baixar PDF do pacote</a>
+        </div>
+        <div class="facts">
+          <div class="fact">
+            <strong data-i18n="duration">16 dias · 15 noites</strong>
+            <span data-i18n="destinations">8 destinos · 5 cidades-base</span>
+          </div>
+          <div class="fact">
+            <strong data-i18n="price_value">€ 4.400,00</strong>
+            <span data-i18n="price_desc">Em acomodação dupla com café da manhã · pacote terrestre</span>
+          </div>
+          <div class="fact">
+            <strong data-i18n="airfare">Aéreo sob consulta</strong>
+            <span data-i18n="airfare_desc">Passagens internacionais e voo Sevilha–Barcelona cotados separadamente.</span>
+          </div>
+        </div>
       </div>
-     </div>
-    </div>
-   </section>
-   <!-- Hospedagem -->
-   <section class="section">
-    <div class="container">
-     <h2 class="title" data-k="19">
-     </h2>
-     <div class="spgrid" id="nights">
-     </div>
-    </div>
-   </section>
-   <!-- Roteiro diário -->
-   <section class="section soft">
-    <div class="container">
-     <h2 class="title" data-k="13">
-     </h2>
-     <p class="desc" data-k="22">
-     </p>
-     <div class="spgrid" id="days">
-     </div>
-    </div>
-   </section>
-   <!-- Serviços e observações -->
-   <section class="section">
-    <div class="container">
-     <div class="spgrid">
-      <div class="tile">
-       <h3 data-k="14">
-       </h3>
-       <p data-k="20">
-       </p>
+    </section>
+
+    <!-- 05 — REGISTROS REAIS DA PATRÍCIA -->
+    <section class="section">
+      <div class="container">
+        <div class="eyebrow" data-i18n="records_label">Registros da Lefer Viagens</div>
+        <h2 class="title" data-i18n="records_title">A Espanha pelos olhos de Patrícia.</h2>
+        <p class="desc" data-i18n="records_desc">Registros de viagens compartilhados pela Lefer Viagens e por Patrícia Lima.</p>
+        <div class="visual">
+          <figure>
+            <img src="espanha-grupo.webp" alt="Viagem entre amigos" data-alt="group" loading="lazy" decoding="async">
+            <figcaption data-i18n="group">Viagem entre amigos</figcaption>
+          </figure>
+          <div class="stack">
+            <figure>
+              <img src="espanha-sevilha.webp" alt="Patrícia em Sevilha" data-alt="patricia_seville" loading="lazy" decoding="async">
+              <figcaption data-i18n="patricia_seville">Patrícia em Sevilha</figcaption>
+            </figure>
+            <figure>
+              <img src="espanha-amigas.webp" alt="Experiências compartilhadas" data-alt="memories" loading="lazy" decoding="async">
+              <figcaption data-i18n="memories">Experiências compartilhadas</figcaption>
+            </figure>
+          </div>
+        </div>
       </div>
-      <div class="tile">
-       <h3 data-k="15">
-       </h3>
-       <p data-k="21">
-       </p>
+    </section>
+
+    <!-- 06 — GALERIA DOS DESTINOS -->
+    <section class="section soft" id="destinos">
+      <div class="container">
+        <div class="eyebrow" data-i18n="gallery_label">Destinos</div>
+        <h2 class="title" data-i18n="gallery_title">Uma Espanha de muitas descobertas.</h2>
+        <p class="desc" data-i18n="gallery_desc">Do patrimônio histórico de Madrid e Toledo à arquitetura da Andaluzia e de Barcelona.</p>
+        <div class="gallery">
+          <figure>
+            <img src="espanha-madrid.webp" alt="Madrid" data-alt="madrid" loading="lazy" decoding="async">
+            <figcaption data-i18n="madrid">Madrid</figcaption>
+          </figure>
+          <figure>
+            <img src="espanha-toledo.webp" alt="Toledo" data-alt="toledo" loading="lazy" decoding="async">
+            <figcaption data-i18n="toledo">Toledo</figcaption>
+          </figure>
+          <figure>
+            <img src="espanha-granada.webp" alt="Granada · Alhambra" data-alt="granada" loading="lazy" decoding="async">
+            <figcaption data-i18n="granada">Granada · Alhambra</figcaption>
+          </figure>
+          <figure>
+            <img src="espanha-frigiliana.webp" alt="Frigiliana · Andaluzia" data-alt="frigiliana" loading="lazy" decoding="async">
+            <figcaption data-i18n="frigiliana">Frigiliana · Andaluzia</figcaption>
+          </figure>
+          <figure>
+            <img src="espanha-sevilha.webp" alt="Sevilha" data-alt="seville" loading="lazy" decoding="async">
+            <figcaption data-i18n="seville">Sevilha</figcaption>
+          </figure>
+          <figure>
+            <img src="espanha-barcelona.webp" alt="Barcelona · Sagrada Família" data-alt="barcelona" loading="lazy" decoding="async">
+            <figcaption data-i18n="barcelona">Barcelona · Sagrada Família</figcaption>
+          </figure>
+        </div>
       </div>
-      <div class="tile">
-       <h3 data-k="16">
-       </h3>
-       <p data-k="17">
-       </p>
+    </section>
+
+    <!-- 07 — ROTEIRO DIA A DIA E HOSPEDAGEM -->
+    <section class="section" id="roteiro">
+      <div class="container">
+        <div class="eyebrow" data-i18n="itinerary_label">Programação</div>
+        <h2 class="title" data-i18n="day_title">Roteiro dia a dia</h2>
+        <p class="desc" data-i18n="route">Madrid, Toledo, Granada, Nerja, Frigiliana, Málaga, Sevilha e Barcelona.</p>
+        <p class="desc" data-i18n="day_desc">Passeios com guias oficiais em português.</p>
+        <div class="days">
+          <article class="day">
+            <time class="day-date" datetime="2027-09-06">06/09</time>
+            <div>
+              <h3 data-i18n="d01_title">Chegada a Madrid</h3>
+              <p data-i18n="d01_desc">Recepção no aeroporto, traslado ao hotel e restante do dia livre.</p>
+              <p class="overnight"><span data-i18n="overnight">Pernoite</span> · <span data-i18n="madrid">Madrid</span></p>
+            </div>
+          </article>
+          <article class="day">
+            <time class="day-date" datetime="2027-09-07">07/09</time>
+            <div>
+              <h3 data-i18n="d02_title">Madrid histórica</h3>
+              <p data-i18n="d02_desc">Passeio de 3 horas pelo centro histórico com guia em português.</p>
+              <p class="overnight"><span data-i18n="overnight">Pernoite</span> · <span data-i18n="madrid">Madrid</span></p>
+            </div>
+          </article>
+          <article class="day">
+            <time class="day-date" datetime="2027-09-08">08/09</time>
+            <div>
+              <h3 data-i18n="d03_title">Palácio Real</h3>
+              <p data-i18n="d03_desc">Visita guiada de 3 horas com ingresso; tempo livre.</p>
+              <p class="overnight"><span data-i18n="overnight">Pernoite</span> · <span data-i18n="madrid">Madrid</span></p>
+            </div>
+          </article>
+          <article class="day">
+            <time class="day-date" datetime="2027-09-09">09/09</time>
+            <div>
+              <h3 data-i18n="d04_title">Toledo</h3>
+              <p data-i18n="d04_desc">Saída às 10h em veículo privativo com guia em português; retorno à tarde.</p>
+              <p class="overnight"><span data-i18n="overnight">Pernoite</span> · <span data-i18n="madrid">Madrid</span></p>
+            </div>
+          </article>
+          <article class="day">
+            <time class="day-date" datetime="2027-09-10">10/09</time>
+            <div>
+              <h3 data-i18n="d05_title">Madrid → Granada</h3>
+              <p data-i18n="d05_desc">Traslados hotel–estação e estação–hotel; viagem de trem.</p>
+              <p class="overnight"><span data-i18n="overnight">Pernoite</span> · <span data-i18n="granada_city">Granada</span></p>
+            </div>
+          </article>
+          <article class="day">
+            <time class="day-date" datetime="2027-09-11">11/09</time>
+            <div>
+              <h3 data-i18n="d06_title">Granada histórica</h3>
+              <p data-i18n="d06_desc">Passeio de 3 horas pelo centro e parte baixa do Albaicín, com visitas externas.</p>
+              <p class="overnight"><span data-i18n="overnight">Pernoite</span> · <span data-i18n="granada_city">Granada</span></p>
+            </div>
+          </article>
+          <article class="day">
+            <time class="day-date" datetime="2027-09-12">12/09</time>
+            <div>
+              <h3 data-i18n="d07_title">Alhambra e Palácios Nasridas</h3>
+              <p data-i18n="d07_desc">Visita de 3 horas com ingresso; encontro na Alhambra. Entrada nos palácios com horário marcado e passaporte original usado na reserva.</p>
+              <p class="overnight"><span data-i18n="overnight">Pernoite</span> · <span data-i18n="granada_city">Granada</span></p>
+            </div>
+          </article>
+          <article class="day">
+            <time class="day-date" datetime="2027-09-13">13/09</time>
+            <div>
+              <h3 data-i18n="d08_title">Nerja e Frigiliana → Málaga</h3>
+              <p data-i18n="d08_desc">Saída às 9h de Granada em veículo privativo com guia acompanhante e paradas nas duas localidades.</p>
+              <p class="overnight"><span data-i18n="overnight">Pernoite</span> · <span data-i18n="malaga">Málaga</span></p>
+            </div>
+          </article>
+          <article class="day">
+            <time class="day-date" datetime="2027-09-14">14/09</time>
+            <div>
+              <h3 data-i18n="d09_title">Málaga</h3>
+              <p data-i18n="d09_desc">Passeio guiado de 3h30 pelo centro e interior da Alcazaba; ingresso a confirmar.</p>
+              <p class="overnight"><span data-i18n="overnight">Pernoite</span> · <span data-i18n="malaga">Málaga</span></p>
+            </div>
+          </article>
+          <article class="day">
+            <time class="day-date" datetime="2027-09-15">15/09</time>
+            <div>
+              <h3 data-i18n="d10_title">Málaga → Sevilha</h3>
+              <p data-i18n="d10_desc">Traslado privativo e hospedagem.</p>
+              <p class="overnight"><span data-i18n="overnight">Pernoite</span> · <span data-i18n="seville">Sevilha</span></p>
+            </div>
+          </article>
+          <article class="day">
+            <time class="day-date" datetime="2027-09-16">16/09</time>
+            <div>
+              <h3 data-i18n="d11_title">Sevilha e flamenco</h3>
+              <p data-i18n="d11_desc">Plaza de España, Santa Cruz e arredores da Catedral, Giralda e Alcázar; espetáculo com uma bebida incluída.</p>
+              <p class="overnight"><span data-i18n="overnight">Pernoite</span> · <span data-i18n="seville">Sevilha</span></p>
+            </div>
+          </article>
+          <article class="day">
+            <time class="day-date" datetime="2027-09-17">17/09</time>
+            <div>
+              <h3 data-i18n="d12_title">Catedral e Alcázar</h3>
+              <p data-i18n="d12_desc">Visita guiada de 4 horas com ingressos; Santa Cruz e vista externa da Giralda.</p>
+              <p class="overnight"><span data-i18n="overnight">Pernoite</span> · <span data-i18n="seville">Sevilha</span></p>
+            </div>
+          </article>
+          <article class="day">
+            <time class="day-date" datetime="2027-09-18">18/09</time>
+            <div>
+              <h3 data-i18n="d13_title">Sevilha → Barcelona</h3>
+              <p data-i18n="d13_desc">Traslados aos aeroportos e hotel; voo sob consulta.</p>
+              <p class="overnight"><span data-i18n="overnight">Pernoite</span> · <span data-i18n="barcelona_city">Barcelona</span></p>
+            </div>
+          </article>
+          <article class="day">
+            <time class="day-date" datetime="2027-09-19">19/09</time>
+            <div>
+              <h3 data-i18n="d14_title">Barcelona histórica</h3>
+              <p data-i18n="d14_desc">Passeio a pé de 3 horas pelo Bairro Gótico e El Born.</p>
+              <p class="overnight"><span data-i18n="overnight">Pernoite</span> · <span data-i18n="barcelona_city">Barcelona</span></p>
+            </div>
+          </article>
+          <article class="day">
+            <time class="day-date" datetime="2027-09-20">20/09</time>
+            <div>
+              <h3 data-i18n="d15_title">Sagrada Família e Park Güell</h3>
+              <p data-i18n="d15_desc">Visita guiada de 3 horas com ingressos.</p>
+              <p class="overnight"><span data-i18n="overnight">Pernoite</span> · <span data-i18n="barcelona_city">Barcelona</span></p>
+            </div>
+          </article>
+          <article class="day">
+            <time class="day-date" datetime="2027-09-21">21/09</time>
+            <div>
+              <h3 data-i18n="d16_title">Saída de Barcelona</h3>
+              <p data-i18n="d16_desc">Traslado ao Porto de Barcelona e encerramento da programação terrestre.</p>
+
+            </div>
+          </article>
+        </div>
+        <h2 class="title" style="margin-top:60px" data-i18n="nights_title">Noites por cidade</h2>
+        <div class="nights">
+          <article class="city">
+            <h3 data-i18n="madrid">Madrid</h3>
+            <p>4 <span data-i18n="night">noites</span></p>
+          </article>
+          <article class="city">
+            <h3 data-i18n="granada_city">Granada</h3>
+            <p>3 <span data-i18n="night">noites</span></p>
+          </article>
+          <article class="city">
+            <h3 data-i18n="malaga">Málaga</h3>
+            <p>2 <span data-i18n="night">noites</span></p>
+          </article>
+          <article class="city">
+            <h3 data-i18n="seville">Sevilha</h3>
+            <p>3 <span data-i18n="night">noites</span></p>
+          </article>
+          <article class="city">
+            <h3 data-i18n="barcelona_city">Barcelona</h3>
+            <p>3 <span data-i18n="night">noites</span></p>
+          </article>
+        </div>
       </div>
-     </div>
-     <div class="actions">
-      <a class="btn primary wa" data-k="4">
-      </a>
-      <a class="btn outline" data-k="5" download="" href="Programa_Espanha_2027.pdf">
-      </a>
-     </div>
-    </div>
-   </section>
+    </section>
+
+    <!-- 08 — INCLUÍDOS E NÃO INCLUÍDOS -->
+    <section class="section soft">
+      <div class="container">
+        <div class="eyebrow" data-i18n="package_label">O pacote</div>
+        <h2 class="title" data-i18n="package_title">O que está incluído e o que não está.</h2>
+        <div class="two">
+          <article class="panel">
+            <h3 data-i18n="included">O que está incluído</h3>
+            <ul class="list yes">
+              <li data-i18n="inc_1">15 noites de hospedagem em acomodação dupla com café da manhã.</li>
+              <li data-i18n="inc_2">Passeios conforme a programação.</li>
+              <li data-i18n="inc_3">Ingressos indicados como incluídos no programa.</li>
+              <li data-i18n="inc_4">Passagem de trem de Madrid a Granada.</li>
+            </ul>
+          </article>
+          <article class="panel">
+            <h3 data-i18n="excluded">O que não está incluído</h3>
+            <ul class="list no">
+              <li data-i18n="exc_1">Despesas extras de caráter pessoal.</li>
+              <li data-i18n="exc_2">Gorjetas.</li>
+              <li data-i18n="exc_3">Seguro viagem.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 09 — VALOR, PAGAMENTO E PDF -->
+    <section class="section" id="investimento">
+      <div class="container">
+        <div class="eyebrow" data-i18n="investment">Investimento</div>
+        <h2 class="title" data-i18n="price_title">Valor e forma de pagamento.</h2>
+        <div class="price-grid">
+          <article class="price-card">
+            <div class="price-label" data-i18n="price_label">Investimento por pessoa</div>
+            <div class="price" data-i18n="price_value">€ 4.400,00</div>
+            <p class="small" data-i18n="price_desc">Em acomodação dupla com café da manhã · pacote terrestre</p>
+            <p class="small" data-i18n="base">Base de 6 viajantes</p>
+            <div class="payment">
+              <div data-i18n="payment">Entrada de 20% e saldo em até 7 vezes no cartão.</div>
+            </div>
+          </article>
+          <article class="price-card">
+            <h3 data-i18n="airfare">Aéreo sob consulta</h3>
+            <div class="payment">
+              <div data-i18n="airfare_desc">Passagens internacionais e voo Sevilha–Barcelona cotados separadamente.</div>
+              <div data-i18n="flight_note">A inclusão do ingresso da Alcazaba de Málaga está a confirmar.</div>
+            </div>
+          </article>
+        </div>
+        <div class="pdfbox">
+          <div>
+            <h3 data-i18n="pdf_title">Programa completo da viagem</h3>
+            <p data-i18n="pdf_desc">Baixe o PDF com o roteiro, os valores e as condições do pacote.</p>
+          </div>
+          <a class="btn primary" data-i18n="pdf" href="Programa_Espanha_2027.pdf" download>Baixar PDF do pacote</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10 — CHAMADA FINAL -->
+    <section class="final">
+      <div class="container">
+        <div class="eyebrow" data-i18n="package_name">Espanha Entre Amigos 2027</div>
+        <h2 data-i18n="talk">Quer conversar com Patrícia sobre esta viagem?</h2>
+        <p class="desc" data-i18n="talk_desc" style="margin:20px auto 0">Entre em contato diretamente pelo WhatsApp para mais informações sobre o pacote.</p>
+        <div class="actions">
+          <a class="btn primary" data-i18n="want" href="https://wa.me/5585988830747?text=Ol%C3%A1%2C%20Patr%C3%ADcia%21%20Encontrei%20no%20seu%20Portal%20Premium%20UrbanWatch%20o%20pacote%20Espanha%20Entre%20Amigos%202027%20%2806%2F09%20a%2021%2F09%29%20e%20gostaria%20de%20receber%20mais%20informa%C3%A7%C3%B5es%20sobre%20a%20viagem." target="_blank" rel="noopener">Quero este pacote</a>
+          <a class="btn outline" data-i18n="pdf" href="Programa_Espanha_2027.pdf" download>Baixar PDF do pacote</a>
+        </div>
+      </div>
+    </section>
   </main>
-  <!-- Rodapé -->
-  <footer>
-   Patrícia Lima · Lefer Viagens · UrbanWatch.app
-  </footer>
-  <!-- WhatsApp flutuante -->
-  <a aria-label="WhatsApp" class="floating wa">
-   WhatsApp
+
+  <!-- 11 — WHATSAPP FLUTUANTE E RODAPÉ -->
+  <a class="whatsapp" href="https://wa.me/5585988830747?text=Ol%C3%A1%2C%20Patr%C3%ADcia%21%20Encontrei%20no%20seu%20Portal%20Premium%20UrbanWatch%20o%20pacote%20Espanha%20Entre%20Amigos%202027%20%2806%2F09%20a%2021%2F09%29%20e%20gostaria%20de%20receber%20mais%20informa%C3%A7%C3%B5es%20sobre%20a%20viagem." aria-label="WhatsApp" target="_blank" rel="noopener">
+    <svg aria-hidden="true" viewBox="0 0 32 32"><path d="M19.11 17.35c-.26-.13-1.54-.76-1.78-.85-.24-.09-.41-.13-.59.13-.17.26-.67.85-.82 1.02-.15.17-.3.2-.56.07-.26-.13-1.09-.4-2.08-1.28-.77-.68-1.29-1.53-1.44-1.79-.15-.26-.02-.4.11-.53.12-.12.26-.3.39-.46.13-.15.17-.26.26-.43.09-.17.04-.33-.02-.46-.07-.13-.59-1.41-.8-1.93-.21-.51-.43-.44-.59-.45h-.5c-.17 0-.46.07-.7.33-.24.26-.91.89-.91 2.17s.93 2.52 1.06 2.69c.13.17 1.83 2.8 4.44 3.93.62.27 1.1.43 1.48.55.62.2 1.19.17 1.64.1.5-.07 1.54-.63 1.76-1.24.22-.61.22-1.13.15-1.24-.06-.11-.24-.17-.5-.3z"></path><path d="M16.03 3.2c-7.05 0-12.78 5.72-12.78 12.77 0 2.25.59 4.45 1.7 6.38L3.14 28.8l6.6-1.73a12.72 12.72 0 0 0 6.29 1.6h.01c7.04 0 12.77-5.73 12.77-12.78 0-3.41-1.33-6.62-3.74-9.03A12.68 12.68 0 0 0 16.03 3.2z"></path></svg>
   </a>
-  <!-- Compartilhamento -->
-  <div class="sharebox" hidden="" id="sharebox">
-   <div class="tile">
-    <h3 data-k="18">
-    </h3>
-    <img alt="QR Code" id="qr" style="width:180px;margin:15px auto"/>
-    <button class="btn primary" onclick="navigator.clipboard.writeText(location.href)">
-     Copiar link / Copy
-    </button>
-    <button class="btn outline" onclick="document.getElementById('sharebox').hidden=true">
-     ×
-    </button>
-   </div>
+  <footer class="footer">
+    Patrícia Lima • (85) 98883-0747 • @patricialima.leferviagens
+    <br>
+    <strong>UrbanWatch.app</strong>
+  </footer>
+
+  <!-- 12 — MODAL DE COMPARTILHAMENTO -->
+  <div class="modal" id="modal" aria-hidden="true">
+    <div class="dialog" role="dialog" aria-modal="true" aria-labelledby="shareTitle">
+      <button class="close" type="button" id="close" data-aria="close" aria-label="Fechar">×</button>
+      <h2 data-i18n="share" id="shareTitle">Compartilhar este Portal</h2>
+      <p class="desc" data-i18n="package_name" style="margin:12px auto 0">Espanha Entre Amigos 2027</p>
+      <div class="qr">
+        <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAR8AAAEfCAIAAAD3NVUaAAAF1ElEQVR4nO3dwY4bNxBAwSjI///y+m7wMAjxmhxt1TkrKfY+EGjRPZ+fn59/gMC/pz8AfC11QUVdUFEXVNQFFXVBRV1QURdU1AUVdUFFXVBRF1TUBRV1QUVdUFEXVNQFFXVBRV1QURdU1AUVdUFFXVBRF1TUBRV1QUVdUPmveNHP51O87I7n6/I3P/zmGy1//OxH2nzNzTcaUzxQwdkFFXVBRV1QURdU1AUVdUElmcgvjT1C9uz8+sJZ81LxfcDz11x6y2/Ic84uqKgLKuqCirqgoi6oqAsqcxP5pbHp+XPfdyH9+WuODd+fu/A35DlnF1TUBRV1QUVdUFEXVNQFlcMT+bPG9sYU8+sLl97wF2cXVNQFFXVBRV1QURdU1AWVXz2R3/R8/D22df3CJfi/mbMLKuqCirqgoi6oqAsq6oLK4Yn82RnuhY9R3dy6fvYyfuHVU35nF1TUBRV1QUVdUFEXVNQFlbmJ/IWPPL3w6aZjLpzdX/gbssnZBRV1QUVdUFEXVNQFFXVBJZnIXziAXhq7Zj6m+D8ae67s93F2QUVdUFEXVNQFFXVBRV1QSSbyzy87jy1Y33z3sdvfm9f2l//lq794GPtdKji7oKIuqKgLKuqCirqgoi6ofMbmmGdHq8VI/S2fc2lsh36xGqj48YKzCyrqgoq6oKIuqKgLKuqCyuE78he+UTFBXrrw4ahjI/Xn77409pE2Obugoi6oqAsq6oKKuqCiLqgkd+S/77Jz8ZGKBTXPXThn33ThHh5nF1TUBRV1QUVdUFEXVNQFlbmtNeu3P7qkZew1n7vwD+T5G73lcxZvtOTsgoq6oKIuqKgLKuqCirqgkmytWbpwQ/rmc1CXirvnr17O85s5u6CiLqioCyrqgoq6oKIuqMxtrRlbUFNMkF+9Hmfsjc5u1xn7SM85u6CiLqioCyrqgoq6oKIuqBzeWvPc2d30xc73t6zHGZuJX/h3tMnZBRV1QUVdUFEXVNQFFXVBZW5rzZjNO/JjK2KWxm5/X/hNzNkxfcHZBRV1QUVdUFEXVNQFFXVBZW5rzdKFz5VdunBrTeHCzUKv/ocIzi6oqAsq6oKKuqCiLqioCyqH78hvDqDHrkWffQ7q2FS6cHZ6fvYPxNkFFXVBRV1QURdU1AUVdUHlxjvyY2P65z++VCxYP/uRnhv72mPpwgU1S84uqKgLKuqCirqgoi6oqAsq794jP3Z5/C276c8+cPXsTPzCMb2zCyrqgoq6oKIuqKgLKuqCytxEvnjo6OZYeXMy+5YVMUsXPtn1uQuvwy85u6CiLqioCyrqgoq6oKIuqLxmj/zZZTJnF5cXXzyMrQY6+2DYs5xdUFEXVNQFFXVBRV1QURdUDk/kxwa7Y5fH37K5pfjxsddcuvDivLMLKuqCirqgoi6oqAsq6oLK4Se7LhW3v8ceOrp09nGvz9/oLbfUL3zU7ZKzCyrqgoq6oKIuqKgLKuqCSjKRf4sLx99jk+6xpTcXfhcyNqZ3dkFFXVBRF1TUBRV1QUVdUEm21ly45vvsIvjiEbKbnv8fvXrDjDvy8J3UBRV1QUVdUFEXVNQFlbk98mNj0GKCXFy1PruH58Kr6wV35OE7qQsq6oKKuqCiLqioCyqHn+x64d3zswvWN6+uX/jNwVv28BScXVBRF1TUBRV1QUVdUFEXVA5P5F/t7EB/c7vO2CL4zdc8+y8JNjm7oKIuqKgLKuqCirqgoi6omMj/f2PPaz37mhc+FWDs1v8mZxdU1AUVdUFFXVBRF1TUBZXDE/mzV5jHnm5a3GcvFsFvfs4L/zaXH8nWGng9dUFFXVBRF1TUBRV1QWVuIn/hVeulzavWY/PrCwflxcqdsS8eCs4uqKgLKuqCirqgoi6oqAsqn7P3muGLObugoi6oqAsq6oKKuqCiLqioCyrqgoq6oKIuqKgLKuqCirqgoi6oqAsq6oKKuqCiLqioCyrqgoq6oKIuqKgLKuqCirqgoi6oqAsqfwCtcNtwEhk58gAAAABJRU5ErkJggg==" alt="QR Code deste pacote" data-alt="qr_alt">
+      </div>
+      <div class="sharebox">
+        <span class="link" title="https://urbanwatch.app/travel/premium/patricia-lima/pacotes/espanha/">https://urbanwatch.app/travel/premium/patricia-lima/pacotes/espanha/</span>
+        <button class="copy" data-i18n="copy" type="button" id="copy">Copiar link</button>
+      </div>
+      <button class="btn primary" data-i18n="native" type="button" id="native" style="margin-top:14px">Compartilhar agora</button>
+    </div>
   </div>
-  <!-- JavaScript -->
   <script>
-   // 01 — TRADUÇÕES, ROTEIRO E INTERAÇÕES
-const labels = [
-        [
-        "Espanha", 
-        "Entre Amigos", 
-        "06 a 21 de setembro de 2027", 
-        "16 dias · 15 noites", 
-        "Quero este pacote", 
-        "Baixar PDF do pacote", 
-        "Voltar ao Portal", 
-        "Ver outros destinos", 
-        "8 destinos · 5 cidades-base", 
-        "Investimento por pessoa", 
-        "Em acomodação dupla com café da manhã · pacote terrestre", 
-        "Base de 6 viajantes", 
-        "Entrada de 20% e saldo em até 7 vezes no cartão.", 
-        "Roteiro dia a dia", 
-        "O que está incluído", 
-        "O que não está incluído", 
-        "Aéreo sob consulta", 
-        "Passagens internacionais e voo Sevilha–Barcelona cotados separadamente.", 
-        "Compartilhar este Portal", 
-        "Noites por cidade", 
-        "15 noites de hospedagem em acomodação dupla com café da manhã; passeios conforme programação; ingressos indicados como incluídos; trem Madrid–Granada.", 
-        "Despesas pessoais, gorjetas e seguro viagem.", 
-        "Passeios com guias oficiais em português."
-    ], 
-        [
-        "Spain", 
-        "Among Friends", 
-        "September 6–21, 2027", 
-        "16 days · 15 nights", 
-        "I want this package", 
-        "Download package PDF", 
-        "Back to portal", 
-        "Other destinations", 
-        "8 destinations · 5 base cities", 
-        "Price per person", 
-        "Double occupancy with breakfast · land package", 
-        "Based on 6 travelers", 
-        "20% deposit and balance in up to 7 card installments.", 
-        "Day-by-day itinerary", 
-        "Included", 
-        "Not included", 
-        "Flights on request", 
-        "International flights and Seville–Barcelona flight quoted separately.", 
-        "Share this portal", 
-        "Nights by city", 
-        "15 nights in double rooms with breakfast; scheduled tours; admission tickets specified as included; Madrid–Granada train.", 
-        "Personal expenses, tips and travel insurance.", 
-        "Tours with official Portuguese-speaking guides."
-    ], 
-        [
-        "España", 
-        "Entre Amigos", 
-        "6 al 21 de septiembre de 2027", 
-        "16 días · 15 noches", 
-        "Quiero este paquete", 
-        "Descargar PDF", 
-        "Volver al portal", 
-        "Otros destinos", 
-        "8 destinos · 5 ciudades base", 
-        "Precio por persona", 
-        "Habitación doble con desayuno · paquete terrestre", 
-        "Base de 6 viajeros", 
-        "Entrada del 20% y saldo en hasta 7 cuotas con tarjeta.", 
-        "Itinerario día a día", 
-        "Incluido", 
-        "No incluido", 
-        "Vuelos bajo consulta", 
-        "Vuelos internacionales y Sevilla–Barcelona cotizados por separado.", 
-        "Compartir este portal", 
-        "Noches por ciudad", 
-        "15 noches en habitación doble con desayuno; visitas según programa; entradas indicadas como incluidas; tren Madrid–Granada.", 
-        "Gastos personales, propinas y seguro de viaje.", 
-        "Visitas con guías oficiales de habla portuguesa."
-    ], 
-        [
-        "西班牙", 
-        "好友同行", 
-        "2027年9月6日至21日", 
-        "16天 · 15晚", 
-        "我想预订此行程", 
-        "下载行程PDF", 
-        "返回主页", 
-        "其他目的地", 
-        "8个目的地 · 5座住宿城市", 
-        "每人价格", 
-        "双人间含早餐 · 地面行程", 
-        "以6位旅客为基础", 
-        "首付20%，余款可刷卡分最多7期支付。", 
-        "每日行程", 
-        "费用包含", 
-        "费用不含", 
-        "机票另询", 
-        "国际航班及塞维利亚至巴塞罗那航班另行报价。", 
-        "分享此门户", 
-        "各城市住宿晚数", 
-        "15晚双人间含早餐；行程所列游览；注明包含的门票；马德里至格拉纳达火车。", 
-        "个人开支、小费及旅行保险。", 
-        "由官方葡语导游带领游览。"
-    ]
-    ], days = [
-        [
-        "Chegada a Madrid|Recepção no aeroporto, traslado ao hotel e restante do dia livre.", 
-        "Madrid histórica|Passeio de 3 horas pelo centro histórico com guia em português.", 
-        "Palácio Real|Visita guiada de 3 horas com ingresso; tempo livre.", 
-        "Toledo|Saída às 10h em veículo privativo com guia em português; retorno à tarde.", 
-        "Madrid → Granada|Traslados hotel–estação e estação–hotel; viagem de trem.", 
-        "Granada histórica|Passeio de 3 horas pelo centro e parte baixa do Albaicín, com visitas externas.", 
-        "Alhambra e Palácios Nasridas|Visita de 3 horas com ingresso; encontro na Alhambra. Entrada nos palácios com horário marcado e passaporte original usado na reserva.", 
-        "Nerja e Frigiliana → Málaga|Saída às 9h de Granada em veículo privativo com guia acompanhante e paradas nas duas localidades.", 
-        "Málaga|Passeio guiado de 3h30 pelo centro e interior da Alcazaba; ingresso a confirmar.", 
-        "Málaga → Sevilha|Traslado privativo e hospedagem.", 
-        "Sevilha e flamenco|Plaza de España, Santa Cruz e arredores da Catedral, Giralda e Alcázar; espetáculo com uma bebida incluída.", 
-        "Catedral e Alcázar|Visita guiada de 4 horas com ingressos; Santa Cruz e vista externa da Giralda.", 
-        "Sevilha → Barcelona|Traslados aos aeroportos e hotel; voo sob consulta.", 
-        "Barcelona histórica|Passeio a pé de 3 horas pelo Bairro Gótico e El Born.", 
-        "Sagrada Família e Park Güell|Visita guiada de 3 horas com ingressos.", 
-        "Saída de Barcelona|Traslado ao Porto de Barcelona e encerramento da programação terrestre."
-    ], 
-        [
-        "Arrival in Madrid|Airport reception, hotel transfer and free time.", 
-        "Historic Madrid|3-hour historic center tour with Portuguese-speaking guide.", 
-        "Royal Palace|3-hour guided visit with admission; free time.", 
-        "Toledo|10 am departure by private vehicle with Portuguese-speaking guide; afternoon return.", 
-        "Madrid → Granada|Hotel and station transfers; train journey.", 
-        "Historic Granada|3-hour tour of the center and lower Albaicín, exterior visits.", 
-        "Alhambra and Nasrid Palaces|3-hour visit with admission; meet at Alhambra. Timed palace entry requires original passport used for booking.", 
-        "Nerja and Frigiliana → Málaga|9 am departure from Granada by private vehicle with guide and stops in both towns.", 
-        "Málaga|3.5-hour guided center and Alcazaba interior tour; admission to be confirmed.", 
-        "Málaga → Seville|Private transfer and accommodation.", 
-        "Seville and flamenco|Plaza de España, Santa Cruz and surroundings of Cathedral, Giralda and Alcázar; show with one drink.", 
-        "Cathedral and Alcázar|4-hour guided visit with admission; Santa Cruz and exterior of Giralda.", 
-        "Seville → Barcelona|Airport and hotel transfers; flight on request.", 
-        "Historic Barcelona|3-hour walking tour of Gothic Quarter and El Born.", 
-        "Sagrada Família and Park Güell|3-hour guided tour with admission.", 
-        "Barcelona departure|Transfer to Barcelona port; land itinerary ends."
-    ], 
-        [
-        "Llegada a Madrid|Recepción en aeropuerto, traslado al hotel y tiempo libre.", 
-        "Madrid histórica|Visita de 3 horas al centro con guía en portugués.", 
-        "Palacio Real|Visita guiada de 3 horas con entrada; tiempo libre.", 
-        "Toledo|Salida a las 10 h en vehículo privado con guía en portugués; regreso por la tarde.", 
-        "Madrid → Granada|Traslados entre hotel y estación; viaje en tren.", 
-        "Granada histórica|Visita de 3 horas al centro y Albaicín bajo, visitas exteriores.", 
-        "Alhambra y Palacios Nazaríes|Visita de 3 horas con entrada; encuentro en Alhambra. Acceso con horario reservado y pasaporte original usado en la reserva.", 
-        "Nerja y Frigiliana → Málaga|Salida de Granada a las 9 h en vehículo privado con guía y paradas en ambas localidades.", 
-        "Málaga|Visita guiada de 3 h 30 al centro e interior de Alcazaba; entrada por confirmar.", 
-        "Málaga → Sevilla|Traslado privado y alojamiento.", 
-        "Sevilla y flamenco|Plaza de España, Santa Cruz y alrededores de Catedral, Giralda y Alcázar; espectáculo con una bebida.", 
-        "Catedral y Alcázar|Visita guiada de 4 horas con entradas; Santa Cruz y exterior de Giralda.", 
-        "Sevilla → Barcelona|Traslados de aeropuerto y hotel; vuelo bajo consulta.", 
-        "Barcelona histórica|Paseo de 3 horas por Barrio Gótico y El Born.", 
-        "Sagrada Familia y Park Güell|Visita guiada de 3 horas con entradas.", 
-        "Salida de Barcelona|Traslado al puerto de Barcelona y fin del programa terrestre."
-    ], 
-        [
-        "抵达马德里|机场接机，送往酒店，其余时间自由活动。", 
-        "马德里历史中心|葡语导游带领游览历史中心3小时。", 
-        "马德里王宫|3小时导览含门票，之后自由活动。", 
-        "托莱多|上午10点乘专车出发，葡语导游陪同，下午返回。", 
-        "马德里→格拉纳达|酒店与车站接送，乘火车前往格拉纳达。", 
-        "格拉纳达古城|游览市中心及阿尔拜辛下城区3小时，外观参观。", 
-        "阿尔罕布拉宫与纳斯里德宫|3小时游览含门票，在宫殿会合。纳斯里德宫须按预约时间持预订时使用的护照原件入场。", 
-        "内尔哈与弗里希利亚纳→马拉加|上午9点从格拉纳达乘专车出发，导游陪同，途中停留两地。", 
-        "马拉加|3.5小时导览市中心及阿尔卡萨瓦城堡内部，门票待确认。", 
-        "马拉加→塞维利亚|专车接送及住宿。", 
-        "塞维利亚与弗拉门戈|西班牙广场、圣十字区及大教堂、吉拉尔达塔和王宫周边；演出含一杯饮品。", 
-        "大教堂与王宫|4小时导览含门票，圣十字区及吉拉尔达塔外观。", 
-        "塞维利亚→巴塞罗那|机场及酒店接送，航班另询。", 
-        "巴塞罗那古城|哥特区及埃尔博恩区3小时步行游览。", 
-        "圣家堂与古埃尔公园|3小时导览含门票。", 
-        "离开巴塞罗那|送往巴塞罗那港，地面行程结束。"
-    ]
-    ];
-const codes = [
-        'pt', 
-        'en', 
-        'es', 
-        'zh'
-    ];
-const msg = 'Olá, Patrícia! Encontrei no seu Portal Premium UrbanWatch o pacote Espanha Entre Amigos 2027 (06/09 a 21/09) e gostaria de receber mais informações sobre a viagem.';
-document.querySelectorAll('.wa').forEach(a => { a.href = 'https://wa.me/5585988830747?text=' + encodeURIComponent(msg); a.target = '_blank'; a.rel = 'noopener'; });
-function setLang(i) { document.documentElement.lang = codes[i]; document.querySelectorAll('[data-k]').forEach(e => e.textContent = labels[i][+e.dataset.k]); document.getElementById('lang').innerHTML = codes.map((c, j) => `<button class="${i === j ? 'active' : ''}" onclick="setLang(${j})">${c === 'zh' ? '中文' : c.toUpperCase()}</button>`).join(''); document.getElementById('days').innerHTML = days[i].map((s, j) => { let [t, d] = s.split('|'); return `<article class="tile"><small>${String(j + 6).padStart(2, '0')}/09</small><h3>${t}</h3><p>${d}</p></article>`; }).join(''); let cities = [
-        [
-        'Madrid', 
-        'Granada', 
-        'Málaga', 
-        'Sevilha', 
-        'Barcelona'
-    ], 
-        [
-        'Madrid', 
-        'Granada', 
-        'Málaga', 
-        'Seville', 
-        'Barcelona'
-    ], 
-        [
-        'Madrid', 
-        'Granada', 
-        'Málaga', 
-        'Sevilla', 
-        'Barcelona'
-    ], 
-        [
-        '马德里', 
-        '格拉纳达', 
-        '马拉加', 
-        '塞维利亚', 
-        '巴塞罗那'
-    ]
-    ]; document.getElementById('nights').innerHTML = cities[i].map((c, j) => `<div class="tile"><h3>${c}</h3>${[4, 3, 2, 3, 3][j]} ${[
-        'noites', 
-        'nights', 
-        'noches', 
-        '晚'
-    ][i]}</div>`).join(''); }
-function share() { document.getElementById('qr').src = 'https://api.qrserver.com/v1/create-qr-code/?size=180x180&data=' + encodeURIComponent(location.href); document.getElementById('sharebox').hidden = false; }
-setLang(0);
+// 13 — CONFIGURAÇÃO, TRADUÇÕES E INTERAÇÕES
+const pageUrl = "https://urbanwatch.app/travel/premium/patricia-lima/pacotes/espanha/";
+const translations = {
+  "pt": {
+    "country": "Espanha",
+    "subtitle": "Entre Amigos",
+    "date": "06 a 21 de setembro de 2027",
+    "duration": "16 dias · 15 noites",
+    "want": "Quero este pacote",
+    "pdf": "Baixar PDF do pacote",
+    "back": "Voltar ao Portal",
+    "other": "Ver outros destinos",
+    "destinations": "8 destinos · 5 cidades-base",
+    "price_label": "Investimento por pessoa",
+    "price_desc": "Em acomodação dupla com café da manhã · pacote terrestre",
+    "base": "Base de 6 viajantes",
+    "payment": "Entrada de 20% e saldo em até 7 vezes no cartão.",
+    "day_title": "Roteiro dia a dia",
+    "included": "O que está incluído",
+    "excluded": "O que não está incluído",
+    "airfare": "Aéreo sob consulta",
+    "airfare_desc": "Passagens internacionais e voo Sevilha–Barcelona cotados separadamente.",
+    "share": "Compartilhar este Portal",
+    "nights_title": "Noites por cidade",
+    "included_desc": "15 noites de hospedagem em acomodação dupla com café da manhã; passeios conforme programação; ingressos indicados como incluídos; trem Madrid–Granada.",
+    "excluded_desc": "Despesas pessoais, gorjetas e seguro viagem.",
+    "day_desc": "Passeios com guias oficiais em português.",
+    "kicker": "Lefer Viagens • 2027",
+    "package_name": "Espanha Entre Amigos 2027",
+    "route": "Madrid, Toledo, Granada, Nerja, Frigiliana, Málaga, Sevilha e Barcelona.",
+    "hero_intro": "Uma viagem em grupo entre cidades históricas, palácios e paisagens da Andaluzia e do Mediterrâneo.",
+    "records_label": "Registros da Lefer Viagens",
+    "records_title": "A Espanha pelos olhos de Patrícia.",
+    "records_desc": "Registros de viagens compartilhados pela Lefer Viagens e por Patrícia Lima.",
+    "group": "Viagem entre amigos",
+    "patricia_seville": "Patrícia em Sevilha",
+    "memories": "Experiências compartilhadas",
+    "gallery_label": "Destinos",
+    "gallery_title": "Uma Espanha de muitas descobertas.",
+    "gallery_desc": "Do patrimônio histórico de Madrid e Toledo à arquitetura da Andaluzia e de Barcelona.",
+    "madrid": "Madrid",
+    "toledo": "Toledo",
+    "granada": "Granada · Alhambra",
+    "frigiliana": "Frigiliana · Andaluzia",
+    "barcelona": "Barcelona · Sagrada Família",
+    "seville": "Sevilha",
+    "malaga": "Málaga",
+    "itinerary_label": "Programação",
+    "package_label": "O pacote",
+    "package_title": "O que está incluído e o que não está.",
+    "inc_1": "15 noites de hospedagem em acomodação dupla com café da manhã.",
+    "inc_2": "Passeios conforme a programação.",
+    "inc_3": "Ingressos indicados como incluídos no programa.",
+    "inc_4": "Passagem de trem de Madrid a Granada.",
+    "exc_1": "Despesas extras de caráter pessoal.",
+    "exc_2": "Gorjetas.",
+    "exc_3": "Seguro viagem.",
+    "investment": "Investimento",
+    "price_title": "Valor e forma de pagamento.",
+    "price_value": "€ 4.400,00",
+    "flight_note": "A inclusão do ingresso da Alcazaba de Málaga está a confirmar.",
+    "pdf_title": "Programa completo da viagem",
+    "pdf_desc": "Baixe o PDF com o roteiro, os valores e as condições do pacote.",
+    "talk": "Quer conversar com Patrícia sobre esta viagem?",
+    "talk_desc": "Entre em contato diretamente pelo WhatsApp para mais informações sobre o pacote.",
+    "copy": "Copiar link",
+    "copied": "Copiado!",
+    "native": "Compartilhar agora",
+    "close": "Fechar",
+    "overnight": "Pernoite",
+    "night": "noites",
+    "qr_alt": "QR Code deste pacote",
+    "d01_title": "Chegada a Madrid",
+    "d01_desc": "Recepção no aeroporto, traslado ao hotel e restante do dia livre.",
+    "d02_title": "Madrid histórica",
+    "d02_desc": "Passeio de 3 horas pelo centro histórico com guia em português.",
+    "d03_title": "Palácio Real",
+    "d03_desc": "Visita guiada de 3 horas com ingresso; tempo livre.",
+    "d04_title": "Toledo",
+    "d04_desc": "Saída às 10h em veículo privativo com guia em português; retorno à tarde.",
+    "d05_title": "Madrid → Granada",
+    "d05_desc": "Traslados hotel–estação e estação–hotel; viagem de trem.",
+    "d06_title": "Granada histórica",
+    "d06_desc": "Passeio de 3 horas pelo centro e parte baixa do Albaicín, com visitas externas.",
+    "d07_title": "Alhambra e Palácios Nasridas",
+    "d07_desc": "Visita de 3 horas com ingresso; encontro na Alhambra. Entrada nos palácios com horário marcado e passaporte original usado na reserva.",
+    "d08_title": "Nerja e Frigiliana → Málaga",
+    "d08_desc": "Saída às 9h de Granada em veículo privativo com guia acompanhante e paradas nas duas localidades.",
+    "d09_title": "Málaga",
+    "d09_desc": "Passeio guiado de 3h30 pelo centro e interior da Alcazaba; ingresso a confirmar.",
+    "d10_title": "Málaga → Sevilha",
+    "d10_desc": "Traslado privativo e hospedagem.",
+    "d11_title": "Sevilha e flamenco",
+    "d11_desc": "Plaza de España, Santa Cruz e arredores da Catedral, Giralda e Alcázar; espetáculo com uma bebida incluída.",
+    "d12_title": "Catedral e Alcázar",
+    "d12_desc": "Visita guiada de 4 horas com ingressos; Santa Cruz e vista externa da Giralda.",
+    "d13_title": "Sevilha → Barcelona",
+    "d13_desc": "Traslados aos aeroportos e hotel; voo sob consulta.",
+    "d14_title": "Barcelona histórica",
+    "d14_desc": "Passeio a pé de 3 horas pelo Bairro Gótico e El Born.",
+    "d15_title": "Sagrada Família e Park Güell",
+    "d15_desc": "Visita guiada de 3 horas com ingressos.",
+    "d16_title": "Saída de Barcelona",
+    "d16_desc": "Traslado ao Porto de Barcelona e encerramento da programação terrestre.",
+    "granada_city": "Granada",
+    "barcelona_city": "Barcelona"
+  },
+  "en": {
+    "country": "Spain",
+    "subtitle": "Among Friends",
+    "date": "September 6–21, 2027",
+    "duration": "16 days · 15 nights",
+    "want": "I want this package",
+    "pdf": "Download package PDF",
+    "back": "Back to portal",
+    "other": "Other destinations",
+    "destinations": "8 destinations · 5 base cities",
+    "price_label": "Price per person",
+    "price_desc": "Double occupancy with breakfast · land package",
+    "base": "Based on 6 travelers",
+    "payment": "20% deposit and balance in up to 7 card installments.",
+    "day_title": "Day-by-day itinerary",
+    "included": "Included",
+    "excluded": "Not included",
+    "airfare": "Flights on request",
+    "airfare_desc": "International flights and Seville–Barcelona flight quoted separately.",
+    "share": "Share this portal",
+    "nights_title": "Nights by city",
+    "included_desc": "15 nights in double rooms with breakfast; scheduled tours; admission tickets specified as included; Madrid–Granada train.",
+    "excluded_desc": "Personal expenses, tips and travel insurance.",
+    "day_desc": "Tours with official Portuguese-speaking guides.",
+    "kicker": "Lefer Viagens • 2027",
+    "package_name": "Spain Among Friends 2027",
+    "route": "Madrid, Toledo, Granada, Nerja, Frigiliana, Málaga, Seville and Barcelona.",
+    "hero_intro": "A group journey through historic cities, palaces and the landscapes of Andalusia and the Mediterranean.",
+    "records_label": "Lefer Viagens travel memories",
+    "records_title": "Spain through Patrícia’s eyes.",
+    "records_desc": "Travel photographs shared by Lefer Viagens and Patrícia Lima.",
+    "group": "Travel with friends",
+    "patricia_seville": "Patrícia in Seville",
+    "memories": "Shared experiences",
+    "gallery_label": "Destinations",
+    "gallery_title": "A Spain full of discoveries.",
+    "gallery_desc": "From the historic heritage of Madrid and Toledo to the architecture of Andalusia and Barcelona.",
+    "madrid": "Madrid",
+    "toledo": "Toledo",
+    "granada": "Granada · Alhambra",
+    "frigiliana": "Frigiliana · Andalusia",
+    "barcelona": "Barcelona · Sagrada Família",
+    "seville": "Seville",
+    "malaga": "Málaga",
+    "itinerary_label": "Itinerary",
+    "package_label": "The package",
+    "package_title": "What is and is not included.",
+    "inc_1": "15 nights in double rooms with breakfast.",
+    "inc_2": "Tours according to the itinerary.",
+    "inc_3": "Admission tickets specified as included in the itinerary.",
+    "inc_4": "Train ticket from Madrid to Granada.",
+    "exc_1": "Personal expenses.",
+    "exc_2": "Tips.",
+    "exc_3": "Travel insurance.",
+    "investment": "Price",
+    "price_title": "Price and payment terms.",
+    "price_value": "€4,400.00",
+    "flight_note": "Admission to the Alcazaba of Málaga is to be confirmed.",
+    "pdf_title": "Full travel programme",
+    "pdf_desc": "Download the PDF with the itinerary, prices and package terms.",
+    "talk": "Would you like to speak with Patrícia about this trip?",
+    "talk_desc": "Contact Patrícia directly via WhatsApp for more information about the package.",
+    "copy": "Copy link",
+    "copied": "Copied!",
+    "native": "Share now",
+    "close": "Close",
+    "overnight": "Overnight",
+    "night": "nights",
+    "qr_alt": "QR code for this package",
+    "d01_title": "Arrival in Madrid",
+    "d01_desc": "Airport reception, hotel transfer and free time.",
+    "d02_title": "Historic Madrid",
+    "d02_desc": "3-hour historic center tour with Portuguese-speaking guide.",
+    "d03_title": "Royal Palace",
+    "d03_desc": "3-hour guided visit with admission; free time.",
+    "d04_title": "Toledo",
+    "d04_desc": "10 am departure by private vehicle with Portuguese-speaking guide; afternoon return.",
+    "d05_title": "Madrid → Granada",
+    "d05_desc": "Hotel and station transfers; train journey.",
+    "d06_title": "Historic Granada",
+    "d06_desc": "3-hour tour of the center and lower Albaicín, exterior visits.",
+    "d07_title": "Alhambra and Nasrid Palaces",
+    "d07_desc": "3-hour visit with admission; meet at Alhambra. Timed palace entry requires original passport used for booking.",
+    "d08_title": "Nerja and Frigiliana → Málaga",
+    "d08_desc": "9 am departure from Granada by private vehicle with guide and stops in both towns.",
+    "d09_title": "Málaga",
+    "d09_desc": "3.5-hour guided center and Alcazaba interior tour; admission to be confirmed.",
+    "d10_title": "Málaga → Seville",
+    "d10_desc": "Private transfer and accommodation.",
+    "d11_title": "Seville and flamenco",
+    "d11_desc": "Plaza de España, Santa Cruz and surroundings of Cathedral, Giralda and Alcázar; show with one drink.",
+    "d12_title": "Cathedral and Alcázar",
+    "d12_desc": "4-hour guided visit with admission; Santa Cruz and exterior of Giralda.",
+    "d13_title": "Seville → Barcelona",
+    "d13_desc": "Airport and hotel transfers; flight on request.",
+    "d14_title": "Historic Barcelona",
+    "d14_desc": "3-hour walking tour of Gothic Quarter and El Born.",
+    "d15_title": "Sagrada Família and Park Güell",
+    "d15_desc": "3-hour guided tour with admission.",
+    "d16_title": "Barcelona departure",
+    "d16_desc": "Transfer to Barcelona port; land itinerary ends.",
+    "granada_city": "Granada",
+    "barcelona_city": "Barcelona"
+  },
+  "es": {
+    "country": "España",
+    "subtitle": "Entre Amigos",
+    "date": "6 al 21 de septiembre de 2027",
+    "duration": "16 días · 15 noches",
+    "want": "Quiero este paquete",
+    "pdf": "Descargar PDF",
+    "back": "Volver al portal",
+    "other": "Otros destinos",
+    "destinations": "8 destinos · 5 ciudades base",
+    "price_label": "Precio por persona",
+    "price_desc": "Habitación doble con desayuno · paquete terrestre",
+    "base": "Base de 6 viajeros",
+    "payment": "Entrada del 20% y saldo en hasta 7 cuotas con tarjeta.",
+    "day_title": "Itinerario día a día",
+    "included": "Incluido",
+    "excluded": "No incluido",
+    "airfare": "Vuelos bajo consulta",
+    "airfare_desc": "Vuelos internacionales y Sevilla–Barcelona cotizados por separado.",
+    "share": "Compartir este portal",
+    "nights_title": "Noches por ciudad",
+    "included_desc": "15 noches en habitación doble con desayuno; visitas según programa; entradas indicadas como incluidas; tren Madrid–Granada.",
+    "excluded_desc": "Gastos personales, propinas y seguro de viaje.",
+    "day_desc": "Visitas con guías oficiales de habla portuguesa.",
+    "kicker": "Lefer Viagens • 2027",
+    "package_name": "España Entre Amigos 2027",
+    "route": "Madrid, Toledo, Granada, Nerja, Frigiliana, Málaga, Sevilla y Barcelona.",
+    "hero_intro": "Un viaje en grupo entre ciudades históricas, palacios y paisajes de Andalucía y del Mediterráneo.",
+    "records_label": "Recuerdos de viaje de Lefer Viagens",
+    "records_title": "España a través de los ojos de Patrícia.",
+    "records_desc": "Fotografías de viajes compartidas por Lefer Viagens y Patrícia Lima.",
+    "group": "Viaje entre amigos",
+    "patricia_seville": "Patrícia en Sevilla",
+    "memories": "Experiencias compartidas",
+    "gallery_label": "Destinos",
+    "gallery_title": "Una España llena de descubrimientos.",
+    "gallery_desc": "Del patrimonio histórico de Madrid y Toledo a la arquitectura de Andalucía y Barcelona.",
+    "madrid": "Madrid",
+    "toledo": "Toledo",
+    "granada": "Granada · Alhambra",
+    "frigiliana": "Frigiliana · Andalucía",
+    "barcelona": "Barcelona · Sagrada Familia",
+    "seville": "Sevilla",
+    "malaga": "Málaga",
+    "itinerary_label": "Programación",
+    "package_label": "El paquete",
+    "package_title": "Qué está incluido y qué no.",
+    "inc_1": "15 noches en habitación doble con desayuno.",
+    "inc_2": "Visitas según la programación.",
+    "inc_3": "Entradas indicadas como incluidas en el programa.",
+    "inc_4": "Billete de tren de Madrid a Granada.",
+    "exc_1": "Gastos personales extras.",
+    "exc_2": "Propinas.",
+    "exc_3": "Seguro de viaje.",
+    "investment": "Inversión",
+    "price_title": "Precio y forma de pago.",
+    "price_value": "4.400,00 €",
+    "flight_note": "La inclusión de la entrada a la Alcazaba de Málaga está por confirmar.",
+    "pdf_title": "Programa completo del viaje",
+    "pdf_desc": "Descarga el PDF con el itinerario, los valores y las condiciones del paquete.",
+    "talk": "¿Quieres hablar con Patrícia sobre este viaje?",
+    "talk_desc": "Contacta directamente con Patrícia por WhatsApp para más información sobre el paquete.",
+    "copy": "Copiar enlace",
+    "copied": "¡Copiado!",
+    "native": "Compartir ahora",
+    "close": "Cerrar",
+    "overnight": "Alojamiento",
+    "night": "noches",
+    "qr_alt": "Código QR de este paquete",
+    "d01_title": "Llegada a Madrid",
+    "d01_desc": "Recepción en aeropuerto, traslado al hotel y tiempo libre.",
+    "d02_title": "Madrid histórica",
+    "d02_desc": "Visita de 3 horas al centro con guía en portugués.",
+    "d03_title": "Palacio Real",
+    "d03_desc": "Visita guiada de 3 horas con entrada; tiempo libre.",
+    "d04_title": "Toledo",
+    "d04_desc": "Salida a las 10 h en vehículo privado con guía en portugués; regreso por la tarde.",
+    "d05_title": "Madrid → Granada",
+    "d05_desc": "Traslados entre hotel y estación; viaje en tren.",
+    "d06_title": "Granada histórica",
+    "d06_desc": "Visita de 3 horas al centro y Albaicín bajo, visitas exteriores.",
+    "d07_title": "Alhambra y Palacios Nazaríes",
+    "d07_desc": "Visita de 3 horas con entrada; encuentro en Alhambra. Acceso con horario reservado y pasaporte original usado en la reserva.",
+    "d08_title": "Nerja y Frigiliana → Málaga",
+    "d08_desc": "Salida de Granada a las 9 h en vehículo privado con guía y paradas en ambas localidades.",
+    "d09_title": "Málaga",
+    "d09_desc": "Visita guiada de 3 h 30 al centro e interior de Alcazaba; entrada por confirmar.",
+    "d10_title": "Málaga → Sevilla",
+    "d10_desc": "Traslado privado y alojamiento.",
+    "d11_title": "Sevilla y flamenco",
+    "d11_desc": "Plaza de España, Santa Cruz y alrededores de Catedral, Giralda y Alcázar; espectáculo con una bebida.",
+    "d12_title": "Catedral y Alcázar",
+    "d12_desc": "Visita guiada de 4 horas con entradas; Santa Cruz y exterior de Giralda.",
+    "d13_title": "Sevilla → Barcelona",
+    "d13_desc": "Traslados de aeropuerto y hotel; vuelo bajo consulta.",
+    "d14_title": "Barcelona histórica",
+    "d14_desc": "Paseo de 3 horas por Barrio Gótico y El Born.",
+    "d15_title": "Sagrada Familia y Park Güell",
+    "d15_desc": "Visita guiada de 3 horas con entradas.",
+    "d16_title": "Salida de Barcelona",
+    "d16_desc": "Traslado al puerto de Barcelona y fin del programa terrestre.",
+    "granada_city": "Granada",
+    "barcelona_city": "Barcelona"
+  },
+  "zh": {
+    "country": "西班牙",
+    "subtitle": "好友同行",
+    "date": "2027年9月6日至21日",
+    "duration": "16天 · 15晚",
+    "want": "我想预订此行程",
+    "pdf": "下载行程PDF",
+    "back": "返回主页",
+    "other": "其他目的地",
+    "destinations": "8个目的地 · 5座住宿城市",
+    "price_label": "每人价格",
+    "price_desc": "双人间含早餐 · 地面行程",
+    "base": "以6位旅客为基础",
+    "payment": "首付20%，余款可刷卡分最多7期支付。",
+    "day_title": "每日行程",
+    "included": "费用包含",
+    "excluded": "费用不含",
+    "airfare": "机票另询",
+    "airfare_desc": "国际航班及塞维利亚至巴塞罗那航班另行报价。",
+    "share": "分享此门户",
+    "nights_title": "各城市住宿晚数",
+    "included_desc": "15晚双人间含早餐；行程所列游览；注明包含的门票；马德里至格拉纳达火车。",
+    "excluded_desc": "个人开支、小费及旅行保险。",
+    "day_desc": "由官方葡语导游带领游览。",
+    "kicker": "Lefer Viagens • 2027",
+    "package_name": "2027年西班牙好友同行",
+    "route": "马德里、托莱多、格拉纳达、内尔哈、弗里希利亚纳、马拉加、塞维利亚和巴塞罗那。",
+    "hero_intro": "团体旅行穿越历史名城、宫殿以及安达卢西亚与地中海风光。",
+    "records_label": "Lefer Viagens 旅行记录",
+    "records_title": "从 Patrícia 的视角探索西班牙。",
+    "records_desc": "由 Lefer Viagens 与 Patrícia Lima 分享的旅行照片。",
+    "group": "与好友同行",
+    "patricia_seville": "Patrícia 在塞维利亚",
+    "memories": "共度旅行时光",
+    "gallery_label": "旅行目的地",
+    "gallery_title": "发现丰富多彩的西班牙。",
+    "gallery_desc": "从马德里和托莱多的历史遗产，到安达卢西亚和巴塞罗那的建筑。",
+    "madrid": "马德里",
+    "toledo": "托莱多",
+    "granada": "格拉纳达 · 阿尔罕布拉宫",
+    "frigiliana": "弗里希利亚纳 · 安达卢西亚",
+    "barcelona": "巴塞罗那 · 圣家堂",
+    "seville": "塞维利亚",
+    "malaga": "马拉加",
+    "itinerary_label": "行程安排",
+    "package_label": "旅行套餐",
+    "package_title": "费用包含与不含项目。",
+    "inc_1": "15晚双人间住宿含早餐。",
+    "inc_2": "按行程安排游览。",
+    "inc_3": "行程中注明包含的门票。",
+    "inc_4": "马德里至格拉纳达火车票。",
+    "exc_1": "个人额外开支。",
+    "exc_2": "小费。",
+    "exc_3": "旅行保险。",
+    "investment": "旅行费用",
+    "price_title": "价格与付款方式。",
+    "price_value": "4,400欧元",
+    "flight_note": "马拉加阿尔卡萨瓦城堡门票是否包含尚待确认。",
+    "pdf_title": "完整旅行计划",
+    "pdf_desc": "下载包含行程、价格和套餐条件的PDF。",
+    "talk": "想与 Patrícia 咨询这次旅行吗？",
+    "talk_desc": "通过 WhatsApp 直接联系 Patrícia，了解套餐详情。",
+    "copy": "复制链接",
+    "copied": "已复制！",
+    "native": "立即分享",
+    "close": "关闭",
+    "overnight": "住宿",
+    "night": "晚",
+    "qr_alt": "此套餐二维码",
+    "d01_title": "抵达马德里",
+    "d01_desc": "机场接机，送往酒店，其余时间自由活动。",
+    "d02_title": "马德里历史中心",
+    "d02_desc": "葡语导游带领游览历史中心3小时。",
+    "d03_title": "马德里王宫",
+    "d03_desc": "3小时导览含门票，之后自由活动。",
+    "d04_title": "托莱多",
+    "d04_desc": "上午10点乘专车出发，葡语导游陪同，下午返回。",
+    "d05_title": "马德里→格拉纳达",
+    "d05_desc": "酒店与车站接送，乘火车前往格拉纳达。",
+    "d06_title": "格拉纳达古城",
+    "d06_desc": "游览市中心及阿尔拜辛下城区3小时，外观参观。",
+    "d07_title": "阿尔罕布拉宫与纳斯里德宫",
+    "d07_desc": "3小时游览含门票，在宫殿会合。纳斯里德宫须按预约时间持预订时使用的护照原件入场。",
+    "d08_title": "内尔哈与弗里希利亚纳→马拉加",
+    "d08_desc": "上午9点从格拉纳达乘专车出发，导游陪同，途中停留两地。",
+    "d09_title": "马拉加",
+    "d09_desc": "3.5小时导览市中心及阿尔卡萨瓦城堡内部，门票待确认。",
+    "d10_title": "马拉加→塞维利亚",
+    "d10_desc": "专车接送及住宿。",
+    "d11_title": "塞维利亚与弗拉门戈",
+    "d11_desc": "西班牙广场、圣十字区及大教堂、吉拉尔达塔和王宫周边；演出含一杯饮品。",
+    "d12_title": "大教堂与王宫",
+    "d12_desc": "4小时导览含门票，圣十字区及吉拉尔达塔外观。",
+    "d13_title": "塞维利亚→巴塞罗那",
+    "d13_desc": "机场及酒店接送，航班另询。",
+    "d14_title": "巴塞罗那古城",
+    "d14_desc": "哥特区及埃尔博恩区3小时步行游览。",
+    "d15_title": "圣家堂与古埃尔公园",
+    "d15_desc": "3小时导览含门票。",
+    "d16_title": "离开巴塞罗那",
+    "d16_desc": "送往巴塞罗那港，地面行程结束。",
+    "granada_city": "格拉纳达",
+    "barcelona_city": "巴塞罗那"
+  }
+};
+const languageCodes = {
+  pt: "pt-BR",
+  en: "en",
+  es: "es",
+  zh: "zh-CN"
+};
+const languageButtons = document.querySelectorAll(".lang");
+let currentLanguage = "pt";
+
+function setLanguage(lang) {
+  if (!translations[lang]) {
+    lang = "pt";
+  }
+  currentLanguage = lang;
+  const dictionary = translations[lang];
+  document.documentElement.lang = languageCodes[lang];
+  document.documentElement.dataset.language = lang;
+  document.title = dictionary.package_name + " | Patrícia Lima - Lefer Viagens";
+
+  document.querySelectorAll("[data-i18n]").forEach(element => {
+    const key = element.dataset.i18n;
+    if (dictionary[key] !== undefined) {
+      element.textContent = dictionary[key];
+    }
+  });
+  document.querySelectorAll("[data-alt]").forEach(element => {
+    element.alt = dictionary[element.dataset.alt];
+  });
+  document.querySelectorAll("[data-aria]").forEach(element => {
+    element.setAttribute("aria-label", dictionary[element.dataset.aria]);
+  });
+  languageButtons.forEach(button => {
+    const active = button.dataset.lang === lang;
+    button.classList.toggle("active", active);
+    button.setAttribute("aria-pressed", String(active));
+  });
+  try {
+    localStorage.setItem("urbanwatch-language", lang);
+  } catch (error) {
+    // A escolha continua funcionando mesmo sem armazenamento.
+  }
+}
+
+languageButtons.forEach(button => {
+  button.addEventListener("click", () => {
+    setLanguage(button.dataset.lang);
+  });
+});
+
+let savedLanguage = "pt";
+try {
+  savedLanguage = localStorage.getItem("urbanwatch-language") || "pt";
+} catch (error) {
+  savedLanguage = "pt";
+}
+setLanguage(savedLanguage);
+
+const modal = document.getElementById("modal");
+const shareOpen = document.getElementById("shareOpen");
+const closeButton = document.getElementById("close");
+const copyButton = document.getElementById("copy");
+const nativeButton = document.getElementById("native");
+
+function openShare() {
+  modal.classList.add("open");
+  modal.setAttribute("aria-hidden", "false");
+  closeButton.focus();
+}
+
+function closeShare() {
+  modal.classList.remove("open");
+  modal.setAttribute("aria-hidden", "true");
+  shareOpen.focus();
+}
+
+shareOpen.addEventListener("click", openShare);
+closeButton.addEventListener("click", closeShare);
+modal.addEventListener("click", event => {
+  if (event.target === modal) {
+    closeShare();
+  }
+});
+document.addEventListener("keydown", event => {
+  if (event.key === "Escape" && modal.classList.contains("open")) {
+    closeShare();
+  }
+});
+
+async function copyLink() {
+  try {
+    await navigator.clipboard.writeText(pageUrl);
+    copyButton.textContent = translations[currentLanguage].copied;
+    setTimeout(() => {
+      copyButton.textContent = translations[currentLanguage].copy;
+    }, 1500);
+  } catch (error) {
+    window.prompt(translations[currentLanguage].copy, pageUrl);
+  }
+}
+
+copyButton.addEventListener("click", copyLink);
+nativeButton.addEventListener("click", async () => {
+  if (navigator.share) {
+    try {
+      await navigator.share({
+        title: translations[currentLanguage].package_name,
+        text: translations[currentLanguage].date,
+        url: pageUrl
+      });
+    } catch (error) {
+      if (error.name !== "AbortError") {
+        await copyLink();
+      }
+    }
+  } else {
+    await copyLink();
+  }
+});
   </script>
- </body>
+</body>
 </html>
